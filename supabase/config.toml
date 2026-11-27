@@ -1,0 +1,2 @@
+[functions.submit-match]
+verify_jwt = true

@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+.vercel
+/work/
+
+# Local environment files
+.env.*
+!.env.example
