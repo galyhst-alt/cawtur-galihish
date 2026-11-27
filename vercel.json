@@ -6,10 +6,7 @@
   "functions": {
     "api/match/engine.js": {
       "maxDuration": 30,
-      "includeFiles": [
-        "node_modules/stockfish/bin/stockfish-19-single.js",
-        "node_modules/stockfish/bin/stockfish-19-single.wasm"
-      ]
+      "includeFiles": "node_modules/stockfish/bin/stockfish-19*single.*"
     }
   }
 }
